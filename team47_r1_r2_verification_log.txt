@@ -1,0 +1,45 @@
+[18:10:00] Uygulama başlatıldı (Mod: ESP32 Simülatör / Wi-Fi Hazır).
+[18:12:25] R2 ROTA OK: (1.0, 1.0) -> (2.2, 2.2) | Mesafe: 2.285 m | Segment: 16 (<=0.20m) | Süre: 2.01 ms
+[18:12:39] [DURUM R8/R9] -> MOVING (Otonom İlerliyor)
+[18:12:39] Adım 1/16: (1.0, 1.0)->(1.075, 1.075) (0.106m) [Dur-Ölç-Güncelle OK]
+[18:12:40] Adım 2/16: (1.075, 1.075)->(1.242, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:12:40] Adım 3/16: (1.242, 1.075)->(1.408, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:12:40] Adım 4/16: (1.408, 1.075)->(1.575, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:12:41] Adım 5/16: (1.575, 1.075)->(1.742, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:12:41] Adım 6/16: (1.742, 1.075)->(1.908, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:12:42] Adım 7/16: (1.908, 1.075)->(2.075, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:12:42] Adım 8/16: (2.075, 1.075)->(2.125, 1.125) (0.071m) [Dur-Ölç-Güncelle OK]
+[18:12:43] Adım 9/16: (2.125, 1.125)->(2.125, 1.305) (0.18m) [Dur-Ölç-Güncelle OK]
+[18:12:43] Adım 10/16: (2.125, 1.305)->(2.125, 1.485) (0.18m) [Dur-Ölç-Güncelle OK]
+[18:12:44] Adım 11/16: (2.125, 1.485)->(2.125, 1.665) (0.18m) [Dur-Ölç-Güncelle OK]
+[18:12:44] Adım 12/16: (2.125, 1.665)->(2.125, 1.845) (0.18m) [Dur-Ölç-Güncelle OK]
+[18:12:45] Adım 13/16: (2.125, 1.845)->(2.125, 2.025) (0.18m) [Dur-Ölç-Güncelle OK]
+[18:12:45] Adım 14/16: (2.125, 2.025)->(2.175, 2.075) (0.071m) [Dur-Ölç-Güncelle OK]
+[18:12:46] Adım 15/16: (2.175, 2.075)->(2.175, 2.175) (0.1m) [Dur-Ölç-Güncelle OK]
+[18:12:46] Adım 16/16: (2.175, 2.175)->(2.2, 2.2) (0.035m) [Dur-Ölç-Güncelle OK]
+[18:12:47] [DURUM R8/R9] -> GOAL REACHED (Hedefe Ulaşıldı)
+[18:13:41] R1 RED [Başlangıç]: (1.60, 1.60) engel içinde (occupied). (Süre: 0.02 ms)
+[18:14:40] [DURUM R8/R9] -> STOPPED (IDLE)
+[18:14:40] Senaryo yüklendi: Atlas_Indoor_3x3_Blocked_Wall
+[18:14:55] R2 NO-ROUTE: Başlangıç ve hedef arasında engelsiz yol bulunamadı. (Süre: 3.55 ms)
+[18:15:39] [DURUM R8/R9] -> STOPPED (IDLE)
+[18:15:39] Senaryo yüklendi: Atlas_Indoor_3x3_Nominal
+[18:18:28] R2 ROTA OK: (1.0, 1.0) -> (2.2, 2.2) | Mesafe: 2.285 m | Segment: 16 (<=0.20m) | Süre: 1.67 ms
+[18:18:29] [DURUM R8/R9] -> MOVING (Otonom İlerliyor)
+[18:18:29] Adım 1/16: (1.0, 1.0)->(1.075, 1.075) (0.106m) [Dur-Ölç-Güncelle OK]
+[18:18:30] Adım 2/16: (1.075, 1.075)->(1.242, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:18:30] Adım 3/16: (1.242, 1.075)->(1.408, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:18:31] Adım 4/16: (1.408, 1.075)->(1.575, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:18:31] Adım 5/16: (1.575, 1.075)->(1.742, 1.075) (0.167m) [Dur-Ölç-Güncelle OK]
+[18:18:31] [DURUM R8/R9] -> STOPPED - OBSTACLE DETECTED (R6/R8)
+[18:18:47] [DURUM R8/R9] -> STOPPED (Kurtarıldı - Yeni Başlatma Bekleniyor - R9)
+[18:19:09] === OTOMATİK R1 & R2 DOĞRULAMA TEST PAKETİ BAŞLADI ===
+[18:19:09] R1-T1 (Geçerli A->C): KABUL [1.53 ms]
+[18:19:09] R1-T2 (Geçerli A->B): KABUL [0.1 ms]
+[18:19:09] R1-T3 (Geçerli B->C): KABUL [0.1 ms]
+[18:19:09] R1-T4 (Geçersiz: Engel İçi): RED (R1 RED [Başlangıç]: (1.60, 1.60) engel içinde (occupied).) [0.0 ms]
+[18:19:09] R1-T5 (Geçersiz: Harita Dışı): RED (R1 RED [Hedef]: (3.40, 1.20) harita dışı (0.00-3.00 m).) [0.01 ms]
+[18:19:09] R2-T4 (Kapalı Bariyer A->C): R2 NO-ROUTE: Başlangıç ve hedef arasında engelsiz yol bulunamadı. [3.39 ms]
+[18:19:09] R2-T5 (Çevrili Hedef B->C): R2 NO-ROUTE: Başlangıç ve hedef arasında engelsiz yol bulunamadı. [5.44 ms]
+[18:19:09] === TEST PAKETİ TAMAMLANDI ===
+
