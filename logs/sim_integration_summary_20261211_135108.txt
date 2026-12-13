@@ -1,0 +1,13 @@
+Team 47 donanımsız entegrasyon testi - 2026-12-11 13:51:08
+NOT: Simülatör sonuçlarıdır; gerçek kart testlerinin yerine geçmez.
+[1] A(1.00,1.00, 0°) -> C(2.20,2.20), nominal harita
+  manual_bridge: sonuç=goal, süre=20.9s, 15 segment / 21 nominal komut, adım sonu plan-tahmin farkı maks 28 mm, hedefte GERÇEK konum hatası 14 mm, tahmin-gerçek farkı 12 mm
+    telemetri: logs/sim_manual_bridge_20261211_135108.csv
+  segment_api: sonuç=goal, süre=18.7s, 15 segment / 21 nominal komut, adım sonu plan-tahmin farkı maks 9 mm, hedefte GERÇEK konum hatası 21 mm, tahmin-gerçek farkı 23 mm
+    telemetri: logs/sim_segment_api_20261211_135129.csv
+  manual_bridge_nullsens: sonuç=goal, süre=20.8s, 15 segment / 21 nominal komut, adım sonu plan-tahmin farkı maks 32 mm, hedefte GERÇEK konum hatası 57 mm, tahmin-gerçek farkı 52 mm
+    telemetri: logs/sim_manual_bridge_nullsens_20261211_135148.csv
+[2] R6 engel testi: bariyerli harita, B(2.20,0.80, 90°) -> duvara doğru düz sürüş
+  log: R6: Önde engel: 129 mm < 150 mm
+  done: obstacle
+  robot durduğunda duvara (y=1.50) gerçek mesafe: 128 mm, motor_state=stopped

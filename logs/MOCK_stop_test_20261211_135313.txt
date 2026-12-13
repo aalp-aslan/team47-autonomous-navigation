@@ -1,0 +1,20 @@
+[13:53:13.639] Bağlandı http://127.0.0.1:8080  mode=simulator hardware_ready=True
+[13:53:13.646] Deneme 1: başlangıç ticks L/R=0/0
+[13:53:13.646] GET /move?dir=w&start=1 -> HTTP 200
+[13:53:15.704] POST /api/v1/stop -> HTTP 200 {'acknowledged': True, 'motor_control_available': True, 'http_status': 200, 'rtt_ms': 1.3}  (1 ms)
+  sürüşte ticks L/R=49/50, stop sonrası kayma L/R=1/0, encoder ~0.15 s içinde sabitlendi
+  stop sonrası tekrar komut kodları=[409] (beklenen [409]), motor_state=stopped, stop_reason=api_stop
+  SONUÇ: PASS
+[13:53:18.296] Deneme 2: başlangıç ticks L/R=50/50
+[13:53:18.297] GET /move?dir=w&start=1 -> HTTP 200
+[13:53:20.354] POST /api/v1/stop -> HTTP 200 {'acknowledged': True, 'motor_control_available': True, 'http_status': 200, 'rtt_ms': 0.6}  (1 ms)
+  sürüşte ticks L/R=49/50, stop sonrası kayma L/R=1/0, encoder ~0.15 s içinde sabitlendi
+  stop sonrası tekrar komut kodları=[409] (beklenen [409]), motor_state=stopped, stop_reason=api_stop
+  SONUÇ: PASS
+[13:53:22.940] Deneme 3: başlangıç ticks L/R=100/100
+[13:53:22.941] GET /move?dir=w&start=1 -> HTTP 200
+[13:53:25.000] POST /api/v1/stop -> HTTP 200 {'acknowledged': True, 'motor_control_available': True, 'http_status': 200, 'rtt_ms': 1.0}  (1 ms)
+  sürüşte ticks L/R=50/50, stop sonrası kayma L/R=0/0, encoder ~0.15 s içinde sabitlendi
+  stop sonrası tekrar komut kodları=[409] (beklenen [409]), motor_state=stopped, stop_reason=api_stop
+  SONUÇ: PASS
+ÖZET: 3/3 deneme PASS
